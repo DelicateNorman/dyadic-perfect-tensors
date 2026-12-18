@@ -1,0 +1,10 @@
+n 2 indegrees [1, 5, 10, 10, 5, 1] twice exponent 50 dyadic target 50
+n 3 indegrees [1, 19, 61, 61, 19, 1] twice exponent 282 dyadic target n/a
+n 4 indegrees [1, 45, 210, 210, 45, 1] twice exponent 930 dyadic target 960
+n 5 indegrees [1, 83, 541, 541, 83, 1] twice exponent 2330 dyadic target n/a
+n 6 indegrees [1, 133, 1162, 1162, 133, 1] twice exponent 4914 dyadic target n/a
+n 7 indegrees [1, 195, 2205, 2205, 195, 1] twice exponent 9210 dyadic target n/a
+n 8 indegrees [1, 269, 3826, 3826, 269, 1] twice exponent 15842 dyadic target 16130
+n 9 indegrees [1, 355, 6205, 6205, 355, 1] twice exponent 25530 dyadic target n/a
+n 4 indegrees [8, 16, 232, 229, 22, 5] twice exponent 960 dyadic target 960
+n 8 indegrees [38, 109, 3955, 3935, 119, 36] twice exponent 16008 dyadic target 16130

@@ -1,0 +1,5 @@
+k=2 n=2 rank=50 nullity=14 d-exponent=25
+k=2 n=4 rank=960 nullity=64 d-exponent=480
+k=3 n=4 rank=1440 nullity=96 d-exponent=480
+k=4 n=4 rank=1920 nullity=128 d-exponent=480
+k=2 n=8 rank=16130 nullity=254 d-exponent=8065

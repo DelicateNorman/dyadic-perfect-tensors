@@ -1,0 +1,8 @@
+edge scan 2 [1, 5, 10, 10, 5, 1] 50
+edge scan 4 [8, 16, 232, 229, 22, 5] 960
+edge scan 8 [38, 109, 3955, 3935, 119, 36] 16008
+15 invalid order certificates rejected
+verified pair projections (2, 3) (3, 1) 16
+verified pair projections (2, 4, 3) (4, 3, 6) 64
+verified pair projections (3, 5, 2) (6, 4, 1) 64
+Both methods agree on 51 partitions per state; 50 proper, full ranks 1440 and 1450
